@@ -29,6 +29,8 @@
                 </a></li>
                 <li> <a href="#contacts">
                         Где меня найти</a></li>
+                        <li> <a href="#potato">
+                        Обратная связь</a></li>
             </ul>
         </nav>
     </header>
@@ -55,8 +57,41 @@
                         href="https://otus.ru/journal/5-samyh-izvestnyh-programmistov-v-mire-kotorye-nachinali-s-nulya/#s4">
                         Источник</a></li>
             </ol>
-        </section>
-    </main>
+            <form id="potato" action="">
+                <h2> Оставьте отзыв</h2>
+                <div class="wish">
+                <label for="wish">Тема</label><br>
+<select name="wish" id="wish">      
+    <option disabled selected>Выбрать услугу</option>
+    <option value="1">Заказать услугу</option>
+    <option value="2">Оставитиь отзыв/замечание</option>
+      <option value="3">Предложить сотрудничество</option>
+      <option value="4">Другое</option>
+</select></div> <br>
+
+                    <div class="name">
+                    <label for="name">Ф.И.О</label><br>
+                    <input name="name" id="name" type="Введите имя" placeholder="Пупкин Илья Фёдорович" required>
+                </div>
+                <div class="mail">
+                    <label for="mail">Почта</label><br>
+                    <input name="mail" id="mail" type="Введите почту" placeholder="pelmen22@mail.ru" required>
+                </div>
+                <div class="tel">
+                    <label for="tel">Телефон</label><br>
+                    <input name="tel" id="tel" type="Введите телефон" placeholder="+7" required>
+                </div>
+<div class="info">
+<label for="info">Сообщение</label><br>
+<textarea rows="5" cols="20" name="info" id="info" placeholder="Введите текст" required></textarea><br> </div>
+
+ <div class="checkbox">
+ <input type="checkbox" name="agreement" id="agreement" required checked>
+<label for="agreement"> Согласие на обработку перс данных </label> <br> </div>
+
+<div class="submit">
+<input type="submit" value="ОТПРАВИТЬ"><br></div>
+    </form>
 
     <footer id="contacts">
         <p>&copy; Ляпина Соня, 2026</p>

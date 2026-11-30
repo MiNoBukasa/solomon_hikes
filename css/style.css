@@ -164,6 +164,10 @@ img + p {
     margin-top: 50px;
 }
 
+.content p::first-line {
+    letter-spacing: 20px;
+}
+
 /*---Пример табл и формы---*/
 .my-table {
     border: double lightblue 5px;
@@ -180,34 +184,44 @@ img + p {
     color: darkred;
 }
 
-/*.my-table th:last-child,
-.my-table td:last-child {
+.my-table tbody td:nth-child(odd) {
+    color: darkblue;
+}
+
+.my-table th:first-child,
+.my-table td:first-child {
     text-align: right;
     background-color: #7cfc00;
-}*/
+}
+
+.my-table tbody tr:last-child {
+background-color: aqua;
+}
 
 .my-table {
     background-color: azure;
 }
 
 input {
-    background: yellow;
+    background: white;
     color:#255544;
-    border: 1px solid darkblue;
-    border-radius: 10px;
+    border: none;
     padding: 10px;
     margin-bottom: 20px;
 }
 
 input[type=submit] {
-    background-color: black;
-    color: yellow;
+    background-color: #dcd5eb;
+    color: #255544;
     cursor: pointer;
+    border-radius: 0px;
+    width: 200px;
+    border: none;
 }
 
 input[type=submit]:hover {
-    background: goldenrod;
-    border-radius: 15px;
+    background: #a5162c;
+    border-radius: 0px;
 } 
 
 input[type=checkbox],
@@ -217,14 +231,13 @@ input[type=radio] {
 
 select, 
 textarea {
-     background: yellow;
+     background: rgb(255, 255, 255);
     color:#255544;
-    border: 1px solid darkblue;
-    border-radius: 10px;
+    border: none;
     padding: 10px;
-    margin-bottom: 20px;
-    width: 180px;
+    width: 200px;
 }
+
 
 textarea {
 width: 150px;
