@@ -211,7 +211,7 @@ input {
 }
 
 input[type=submit] {
-    background-color: #dcd5eb;
+    background-color: palegoldenrod;
     color: #255544;
     cursor: pointer;
     border-radius: 0px;
@@ -220,7 +220,7 @@ input[type=submit] {
 }
 
 input[type=submit]:hover {
-    background: #a5162c;
+    background: blue;
     border-radius: 0px;
 } 
 
@@ -240,7 +240,7 @@ textarea {
 
 
 textarea {
-width: 150px;
+width: 170px;
 }
 
 input, textarea, select {
